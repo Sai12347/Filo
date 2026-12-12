@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Source-Cited Document Q&A Assistant",
+  "description": "Upload PDF, DOCX, and TXT documents to ask questions and get grounded answers with inline citations, confidence scores, and page-level source inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
